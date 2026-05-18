@@ -1,0 +1,17 @@
+{
+  "last_full": "2026-05-18T17:32:39",
+  "last_differential": null,
+  "last_any": "2026-05-18T17:32:39",
+  "entries": [
+    {
+      "type": "full",
+      "timestamp": "2026-05-18T17:32:39",
+      "archive_filename": "backup_20260518_173239.zip",
+      "source_dirs": [
+        "./test_data"
+      ],
+      "file_count": 4,
+      "archive_size": 8139304
+    }
+  ]
+}
